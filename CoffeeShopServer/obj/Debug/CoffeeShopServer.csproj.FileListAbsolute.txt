@@ -1,0 +1,8 @@
+C:\Users\STARHIVE\source\repos\CoffeeShopServer\CoffeeShopServer\bin\Debug\CoffeeShopServer.exe.config
+C:\Users\STARHIVE\source\repos\CoffeeShopServer\CoffeeShopServer\bin\Debug\CoffeeShopServer.exe
+C:\Users\STARHIVE\source\repos\CoffeeShopServer\CoffeeShopServer\bin\Debug\CoffeeShopServer.pdb
+C:\Users\STARHIVE\source\repos\CoffeeShopServer\CoffeeShopServer\obj\Debug\CoffeeShopServer.csproj.AssemblyReference.cache
+C:\Users\STARHIVE\source\repos\CoffeeShopServer\CoffeeShopServer\obj\Debug\CoffeeShopServer.csproj.CoreCompileInputs.cache
+C:\Users\STARHIVE\source\repos\CoffeeShopServer\CoffeeShopServer\obj\Debug\CoffeeShopServer.exe
+C:\Users\STARHIVE\source\repos\CoffeeShopServer\CoffeeShopServer\obj\Debug\CoffeeShopServer.pdb
+C:\Users\STARHIVE\source\repos\CoffeeShopServer\CoffeeShopServer\obj\Debug\CoffeeShopServer.exe.config
